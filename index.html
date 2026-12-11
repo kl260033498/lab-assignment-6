@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Food Delivery System</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 30px 16px;
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      color: #263238;
+    }
+    .container { max-width: 950px; margin: auto; }
+    header {
+      background: #d94827;
+      color: white;
+      padding: 26px;
+      border-radius: 12px;
+      text-align: center;
+    }
+    h1 { margin: 0 0 8px; }
+    header p { margin: 0; }
+    .controls { text-align: center; margin: 24px 0; }
+    button {
+      background: #d94827;
+      color: white;
+      border: 0;
+      padding: 12px 22px;
+      border-radius: 7px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover { background: #b9381c; }
+    #message { margin-top: 12px; color: #52616b; }
+    .restaurant-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+    }
+    .restaurant-card {
+      background: white;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 3px 12px rgba(0,0,0,.07);
+      border-top: 4px solid #f08a5d;
+    }
+    .restaurant-card h2 { margin: 0 0 14px; color: #b9381c; font-size: 20px; }
+    .restaurant-card p { margin: 8px 0; }
+    .label { font-weight: bold; }
+    .error { color: #b42318 !important; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Online Food Delivery System</h1>
+      <p>Explore restaurants, food categories, and locations.</p>
+    </header>
+
+    <section class="controls">
+      <button id="loadButton">Load Restaurants</button>
+      <p id="message" aria-live="polite">Click the button to load restaurant details.</p>
+    </section>
+
+    <section id="restaurantList" class="restaurant-list" aria-label="Restaurant details">
+      <!-- Restaurant information will be added here using JavaScript. -->
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
